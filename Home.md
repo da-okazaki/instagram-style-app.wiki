@@ -3,17 +3,29 @@
 Agile Scrum
 
 ### ■ プログラミング言語
-Web    ： React、Sass
+Web    ： React、Sass<br>
 Mobile ： ReactNative
 
 ### ■ Architect / Infra
 Serverless MicroService / AWS
+
+### ■ Faas
+Lambda
 
 ### ■ DB
 DynamoDB
 
 ### ■ Auth
 Cognito (ユーザープール,IDプール - Facebook)
+
+### ■ CDN
+CloudFront
+
+### ■ Push Notification
+Amazon SNS
+
+### ■ async (非同期)
+AppSync (GraphQL)
 
 ### ■ CI / CD
 AWS Codeシリーズ、CycleCI
@@ -24,5 +36,8 @@ CloudFormation, Teraform
 ### ■ Design Tool
 AdobeXD
 
+### ■ communication tool
+Slack, Notion
+
 ### ■ Other
-Expo
+Expo, npm, sourcetree, 
